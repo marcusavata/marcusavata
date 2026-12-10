@@ -19,4 +19,4 @@ Im a 3rd-year Computer Science student @ ULBS. Building software with C/C++, Jav
 ![](https://github-contributor-stats.vercel.app/api?username=marcusavata&limit=5&theme=shadow_red&combine_all_yearly_contributions=true)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=marcusavata&label=Profile%20Views&color=4&icon=1&pretty=false)](https://visitcount.itsvg.in)
+![Profile Views](https://komarev.com/ghpvc/?username=marcusavata&color=red&style=for-the-badge)
